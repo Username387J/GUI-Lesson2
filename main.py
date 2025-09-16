@@ -29,7 +29,7 @@ edit.add_command(label="Cut",command=None)
 edit.add_command(label="Find",command=None)
 
 help = Menu(menubar,tearoff=0)
-menubar.add_cascade(label='Help',menu=edit)
+menubar.add_cascade(label='Help',menu=help)
 
 help.add_command(label='Help',command=None)
 help.add_command(label='About',command=None)
