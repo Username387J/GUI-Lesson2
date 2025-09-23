@@ -15,7 +15,6 @@ file.add_command(label='Save',command=None)
 file.add_separator()
 file.add_command(label='Exit', command=root.destroy)
 
-
 edit = Menu(menubar,tearoff=0)
 menubar.add_cascade(label='Edit',menu=edit)
 
@@ -35,16 +34,12 @@ help.add_command(label='Help',command=None)
 help.add_command(label='About',command=None)
 help.add_command(label='Support',command=None)
 
+view = Menu(menubar,tearoff=0)
+menubar.add_cascade(label='View',menu=help)
 
-
-
-
-
-
-
-
-
-
+view.add_command(label='Zoom In',command=None)
+view.add_command(label='Zoom Out',command=None)
+view.add_command(label='Toolbar',command=None)
 
 root.config(menu=menubar)
 root.mainloop()
